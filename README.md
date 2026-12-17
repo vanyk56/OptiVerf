@@ -6,6 +6,8 @@
 
 ## Скачать для Windows x64
 
+[Скачать исходники заставки и меню · C++ / Direct2D](./downloads/OptiVerf-UI-source.zip?raw=true)
+
 [Скачать ZIP с OptiVerf.exe](./downloads/OptiVerf.zip?raw=true) · [Скачать EXE отдельно](./downloads/OptiVerf.exe?raw=true) · [SHA-256](./downloads/SHA256SUMS)
 
 Если GitHub открыл страницу файла, нажми **Download raw file**. Распакуй ZIP и открой OptiVerf.exe. Сборка без цифровой подписи. Это демонстрация интерфейса, параметры Windows и игры остаются без изменений.
