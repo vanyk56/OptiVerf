@@ -1,0 +1,7 @@
+/build*/
+/out/
+.vs/
+*.obj
+*.o
+*.pdb
+*.user
